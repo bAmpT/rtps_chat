@@ -5,8 +5,7 @@ Publish-Subscribe) wire protocol — the protocol DDS uses for discovery —
 directly on top of POSIX UDP sockets. The goal is to understand the protocol by
 implementing it rather than using an existing DDS stack.
 
-Totally vibecoded using GLM-5.2, no production intent. The project is a single-threaded, single-process chat demo that implements the discovery and pub/sub layers of RTPS, with a
-Python ctypes wrapper for easy experimentation.
+Totally vibecoded using GLM-5.2, no production intent. The project includes a chat demo that implements the discovery and pub/sub layers of RTPS, with a Python ctypes wrapper for easy experimentation.
 
 Currently implements an end-to-end pub/sub chat demo driving four layers of
 the DDSI-RTPS protocol:
